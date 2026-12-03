@@ -1,0 +1,1 @@
+Añade aquí: hero-cartagena.jpg, hero-san-agustin.jpg, level-cartagena.jpg, level-san-agustin.jpg y foto-desarrollador.jpg. Sustituye placeholders cuando tengas las imágenes definitivas.

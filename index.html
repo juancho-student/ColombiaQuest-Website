@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        name="description"
+        content="ColombiaQuest, videojuego educativo 2D sobre la historia y el patrimonio de Colombia."
+    >
+
+    <title>ColombiaQuest | Explora Colombia jugando</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         ENCABEZADO Y NAVEGACIÓN
+    ====================================== -->
+
+    <header>
+        <a class="logo" href="#inicio">
+            <b>COLOMBIAQUEST</b>
+        </a>
+
+        <button id="menuBtn" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <nav id="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#jugar">Jugar</a>
+            <a href="#opinion">Tu opinión</a>
+            <a href="#desarrollador">Desarrollador</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- =====================================
+             SLIDER PRINCIPAL
+        ====================================== -->
+
+        <section class="hero" id="inicio">
+
+            <div class="slides">
+
+                <!-- SLIDE 1: INICIO -->
+
+                <article
+                    class="slide active"
+                    style="background-image: linear-gradient(90deg,#0b1425ed,#0b142580 60%,#0b142522),url('assets/images/slides/slide-01-inicio.webp')"
+                >
+                    <span>COLOMBIAQUEST · VIDEOJUEGO EDUCATIVO</span>
+
+                    <p class="kicker">
+                        AVENTURA · HISTORIA · PATRIMONIO
+                    </p>
+
+                    <h1>
+                        Explora Colombia.<br>
+                        <em>Vive su historia.</em>
+                    </h1>
+
+                    <p>
+                        Recorre escenarios inspirados en el patrimonio colombiano,
+                        supera desafíos y descubre historias mientras juegas.
+                    </p>
+
+                    <a class="btn" href="#jugar">
+                        JUGAR AHORA ↓
+                    </a>
+                </article>
+
+                <!-- SLIDE 2: CARTAGENA -->
+
+                <article
+                    class="slide"
+                    style="background-image: linear-gradient(90deg,#0b1425ed,#0b142580 60%,#0b142522),url('assets/images/slides/slide-02-cartagena.webp')"
+                >
+                    <span>NIVEL 1 · CARTAGENA</span>
+
+                    <p class="kicker">
+                        PATRIMONIO COLONIAL
+                    </p>
+
+                    <h1>
+                        Descubre la historia<br>
+                        <em>de Cartagena.</em>
+                    </h1>
+
+                    <p>
+                        Explora la Ciudad Amurallada, supera obstáculos y conoce
+                        el legado histórico de este destino colombiano.
+                    </p>
+
+                    <a class="btn" href="#jugar">
+                        JUGAR NIVEL 1 ↓
+                    </a>
+                </article>
+
+                <!-- SLIDE 3: SAN AGUSTÍN -->
+
+                <article
+                    class="slide"
+                    style="background-image: linear-gradient(90deg,#0b1425ed,#0b142580 60%,#0b142522),url('assets/images/slides/slide-03-san-agustin.webp')"
+                >
+                    <span>NIVEL 2 · SAN AGUSTÍN</span>
+
+                    <p class="kicker">
+                        LEGADO ARQUEOLÓGICO
+                    </p>
+
+                    <h1>
+                        Conoce un legado<br>
+                        <em>ancestral.</em>
+                    </h1>
+
+                    <p>
+                        Adéntrate en los paisajes de San Agustín y descubre
+                        la riqueza arqueológica y cultural del Huila.
+                    </p>
+
+                    <a class="btn" href="#jugar">
+                        JUGAR NIVEL 2 ↓
+                    </a>
+                </article>
+
+                <!-- SLIDE 4: GAMEPLAY -->
+
+                <article
+                    class="slide"
+                    style="background-image: linear-gradient(90deg,#0b1425ed,#0b142580 60%,#0b142522),url('assets/images/slides/slide-04-gameplay.webp')"
+                >
+                    <span>EXPLORA · SUPERA · APRENDE</span>
+
+                    <p class="kicker">
+                        MECÁNICAS DE JUEGO
+                    </p>
+
+                    <h1>
+                        Aprende<br>
+                        <em>jugando.</em>
+                    </h1>
+
+                    <p>
+                        Salta plataformas, recoge objetos, supera enemigos
+                        y responde preguntas para avanzar en la aventura.
+                    </p>
+
+                    <a class="btn" href="#jugar">
+                        PROBAR EL JUEGO ↓
+                    </a>
+                </article>
+
+                <!-- SLIDE 5: VICTORIA -->
+
+                <article
+                    class="slide"
+                    style="background-image: linear-gradient(90deg,#0b1425ed,#0b142580 60%,#0b142522),url('assets/images/slides/slide-05-victoria.webp')"
+                >
+                    <span>COLOMBIAQUEST v3.0</span>
+
+                    <p class="kicker">
+                        TU AVENTURA COMIENZA AQUÍ
+                    </p>
+
+                    <h1>
+                        ¿Listo para<br>
+                        <em>la aventura?</em>
+                    </h1>
+
+                    <p>
+                        Explora, aprende y descubre la historia y el patrimonio
+                        cultural de Colombia a través del videojuego.
+                    </p>
+
+                    <a class="btn" href="#jugar">
+                        COMENZAR ↓
+                    </a>
+                </article>
+
+            </div>
+
+            <!-- FLECHAS DE NAVEGACIÓN -->
+
+            <div class="arrows">
+                <button id="prev" aria-label="Diapositiva anterior">
+                    ←
+                </button>
+
+                <button id="next" aria-label="Diapositiva siguiente">
+                    →
+                </button>
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             PRESENTACIÓN DEL VIDEOJUEGO
+        ====================================== -->
+
+        <section class="intro wrap">
+
+            <div>
+                <small>
+                    UNA AVENTURA CON IDENTIDAD COLOMBIANA
+                </small>
+
+                <h2>
+                    Aprender también<br>
+                    puede ser una aventura.
+                </h2>
+            </div>
+
+            <p>
+                ColombiaQuest es un videojuego educativo de plataformas 2D
+                desarrollado en Unity. Busca acercar a los jugadores a la
+                historia, la cultura y el patrimonio de Colombia mediante
+                la exploración, los retos y preguntas históricas integradas
+                en el juego.
+            </p>
+
+        </section>
+
+        <!-- =====================================
+             NIVELES DEL VIDEOJUEGO
+        ====================================== -->
+
+        <section class="levels wrap">
+
+            <!-- NIVEL 1 -->
+
+            <article>
+                <img
+                    src="assets/images/level-cartagena.jpg"
+                    onerror="this.src='assets/images/placeholder.svg'"
+                    alt="Nivel Cartagena"
+                >
+
+                <div>
+                    <small>NIVEL 01</small>
+
+                    <h3>Cartagena</h3>
+
+                    <p>
+                        Explora escenarios inspirados en la Ciudad Amurallada
+                        y el Castillo de San Felipe de Barajas.
+                    </p>
+                </div>
+            </article>
+
+            <!-- NIVEL 2 -->
+
+            <article>
+                <img
+                    src="assets/images/level-san-agustin.jpg"
+                    onerror="this.src='assets/images/placeholder.svg'"
+                    alt="Nivel San Agustín"
+                >
+
+                <div>
+                    <small>NIVEL 02</small>
+
+                    <h3>San Agustín</h3>
+
+                    <p>
+                        Descubre un entorno inspirado en el patrimonio
+                        arqueológico del Huila y enfrenta al Guerrero Ancestral.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- =====================================
+             VIDEOJUEGO WEBGL Y DESCARGA WINDOWS
+        ====================================== -->
+
+        <section class="play" id="jugar">
+
+            <div class="wrap">
+
+                <small>
+                    LA AVENTURA TE ESPERA
+                </small>
+
+                <h2>Juega ColombiaQuest</h2>
+
+                <p class="lead">
+                    Juega en computador con teclado o utiliza los controles
+                    en pantalla desde un dispositivo compatible con pantalla táctil.
+                </p>
+
+                <div class="playgrid">
+
+                    <!-- REPRODUCTOR WEBGL -->
+
+                    <div class="game">
+
+                        <div class="bar">
+                            ● ● ●
+                            <b>COLOMBIAQUEST · WEBGL</b>
+                        </div>
+
+                        <iframe
+                            id="game"
+                            src="game/webgl/index.html"
+                            title="ColombiaQuest WebGL"
+                            allow="fullscreen"
+                            allowfullscreen
+                        ></iframe>
+
+                    </div>
+
+                    <!-- CONTROLES Y DESCARGA -->
+
+                    <aside>
+
+                        <div class="info">
+                            <h3>⌨ Controles de teclado</h3>
+
+                            <p>
+                                ← → mover · Espacio saltar
+                            </p>
+                        </div>
+
+                        <div class="info">
+                            <h3>☝ Pantallas táctiles</h3>
+
+                            <p>
+                                Utiliza los botones de movimiento y salto
+                                que aparecen en pantalla.
+                            </p>
+                        </div>
+
+                        <a
+                            class="btn download"
+                            href="downloads/windows/ColombiaQuest-Windows.zip"
+                            download
+                        >
+                            ↓ DESCARGAR VERSIÓN WINDOWS
+                        </a>
+
+                        <small>
+                            Incluye el ejecutable y los archivos necesarios
+                            para jugar en Windows.
+                        </small>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             FORMULARIO DE EVALUACIÓN
+        ====================================== -->
+
+        <section class="feedback wrap" id="opinion">
+
+            <div class="feedback-intro">
+
+                <small>
+                    AYÚDAME A MEJORAR
+                </small>
+
+                <h2>
+                    Tu experiencia<br>
+                    cuenta.
+                </h2>
+
+                <p>
+                    Comparte tu experiencia con ColombiaQuest.
+                    Tus comentarios ayudarán a identificar oportunidades de mejora.
+                </p>
+
+                <p class="privacy">
+                    La evaluación se realiza mediante Microsoft Forms.
+                    Los menores de 18 años pueden participar de forma anónima
+                    y no deben incluir información que permita identificarlos.
+                </p>
+
+            </div>
+
+            <!-- MICROSOFT FORMS -->
+
+            <div class="microsoft-form-wrap">
+
+                <iframe
+                    src="https://forms.cloud.microsoft/r/ftYDLb19nm?embed=true"
+                    title="Formulario de evaluación ColombiaQuest v3.0"
+                    loading="lazy"
+                    allowfullscreen
+                ></iframe>
+
+                <p class="form-fallback">
+                    ¿No puedes visualizar el formulario?
+
+                    <a
+                        href="https://forms.cloud.microsoft/r/ftYDLb19nm"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Ábrelo en una nueva pestaña
+                    </a>.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             SECCIÓN DEL DESARROLLADOR
+        ====================================== -->
+
+        <section class="developer" id="desarrollador">
+
+            <div class="wrap dev">
+
+                <img
+                    src="assets/images/foto-desarrollador.jpg"
+                    onerror="this.src='assets/images/placeholder-profile.svg'"
+                    alt="Fotografía del desarrollador"
+                >
+
+                <div>
+
+                    <small>
+                        DETRÁS DEL PROYECTO
+                    </small>
+
+                    <h2>Desarrollador</h2>
+
+                    <h3>Juan Camilo Molina Chacón</h3>
+
+                    <p>
+                        Desarrollador de ColombiaQuest. Responsable del diseño
+                        e implementación de las mecánicas de juego, programación
+                        en Unity con C#, creación e integración de recursos
+                        visuales y sonoros, construcción de niveles y gestión
+                        del proyecto mediante GitHub.
+                    </p>
+
+                    <a
+                        href="https://github.com/juancho-student/Colombia-Quest-2D"
+                        target="_blank"
+                    >
+                        VER REPOSITORIO EN GITHUB ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         PIE DE PÁGINA
+    ====================================== -->
+
+    <footer>
+
+        <b>COLOMBIAQUEST</b>
+
+        <span>
+            Un videojuego para explorar y valorar el patrimonio colombiano.
+        </span>
+
+        <small>
+            © 2026 · Versión 3.0
+        </small>
+
+    </footer>
+
+    <!-- JAVASCRIPT PRINCIPAL -->
+
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
